@@ -2,8 +2,8 @@
 /target
 Cargo.lock
 
-# KitKat repository
-.kitkat
+# KitCat repository
+.kitcat
 
 # Test directories
 /app
@@ -29,8 +29,5 @@ Cargo.lock
 # OS generated files
 Thumbs.db
 Desktop.ini
-
-# Docs
-/docs
 
 .*

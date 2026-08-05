@@ -51,8 +51,8 @@ We are committed to providing a welcoming and inspiring community for all. Pleas
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/kitcat.git
-cd kitcat
+git clone https://github.com/itsSauraj/kit-cat.git
+cd kit-cat
 
 # Build the project
 cargo build
@@ -148,7 +148,7 @@ kitcat/
 
 - Look for issues labeled `good first issue` for beginner-friendly tasks
 - Issues labeled `help wanted` are looking for contributors
-- Check the [PROJECT_SUMMARY.md](dev-docs/PROJECT_SUMMARY.md) for roadmap items
+- Check the [PROJECT_SUMMARY.md](https://github.com/itsSauraj/kit-cat/blob/master/dev-docs/PROJECT_SUMMARY.md) for roadmap items
 
 ## Coding Standards
 
@@ -537,7 +537,7 @@ Contributors are recognized in:
 
 ## Development Roadmap
 
-See [PROJECT_SUMMARY.md](dev-docs/PROJECT_SUMMARY.md) for the complete roadmap.
+See [PROJECT_SUMMARY.md](https://github.com/itsSauraj/kit-cat/blob/master/dev-docs/PROJECT_SUMMARY.md) for the complete roadmap.
 
 ### Current Phase: Phase 1 Complete ✅
 

@@ -1,7 +1,7 @@
 # KitCat VCS
 
 [![Rust](https://img.shields.io/badge/rust-1.92%2B-orange.svg)](https://www.rust-lang.org/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.rst)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/itsSauraj/kit-cat/blob/master/LICENSE.rst)
 [![Status](https://img.shields.io/badge/status-alpha-yellow.svg)]()
 
 **KitCat** is a Git-like version control system implemented in Rust, designed to be simple, fast, and Git-compatible where possible. It's an educational project demonstrating how version control systems work under the hood.
@@ -60,8 +60,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/kitcat.git
-cd kitcat
+git clone https://github.com/itsSauraj/kit-cat.git
+cd kit-cat
 
 # Build in release mode
 cargo build --release
@@ -70,7 +70,7 @@ cargo build --release
 # Optionally, add to your PATH
 ```
 
-See the [Installation Guide](docs/installation.md) for detailed instructions.
+See the [Installation Guide](https://github.com/itsSauraj/kit-cat/blob/master/docs/installation.md) for detailed instructions.
 
 ### Your First Repository
 
@@ -93,20 +93,20 @@ kitcat commit -m "Initial commit"
 kitcat log
 ```
 
-See the [Quick Start Guide](docs/quick-start.md) for a complete tutorial.
+See the [Quick Start Guide](https://github.com/itsSauraj/kit-cat/blob/master/docs/quick-start.md) for a complete tutorial.
 
 ## 📚 Documentation
 
-Comprehensive documentation is available in the [`docs/`](docs/) directory:
+Comprehensive documentation is available in the [`docs/`](https://github.com/itsSauraj/kit-cat/tree/master/docs) directory:
 
 - **Getting Started**
-  - [Installation Guide](docs/installation.md)
-  - [Quick Start (5 minutes)](docs/quick-start.md)
-  - [Command Reference](docs/command-reference.md)
+  - [Installation Guide](https://github.com/itsSauraj/kit-cat/blob/master/docs/installation.md)
+  - [Quick Start (5 minutes)](https://github.com/itsSauraj/kit-cat/blob/master/docs/quick-start.md)
+  - [Command Reference](https://github.com/itsSauraj/kit-cat/blob/master/docs/command-reference.md)
 
 - **Guides**
-  - [Testing Guide](docs/testing-guide.md) - How to test KitCat
-  - [Architecture](docs/architecture.md) - System design and internals
+  - [Testing Guide](https://github.com/itsSauraj/kit-cat/blob/master/docs/testing-guide.md) - How to test KitCat
+  - [Architecture](https://github.com/itsSauraj/kit-cat/blob/master/docs/architecture.md) - System design and internals
 
 ## 🛠️ Development
 
@@ -271,7 +271,7 @@ KitCat uses a modular architecture:
 - Zlib compression
 - Split directories for performance
 
-See [Architecture Documentation](docs/architecture.md) for details.
+See [Architecture Documentation](https://github.com/itsSauraj/kit-cat/blob/master/docs/architecture.md) for details.
 
 ## 🎯 Project Goals
 
@@ -309,7 +309,7 @@ See [Architecture Documentation](docs/architecture.md) for details.
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) (coming soon) for details on our code of conduct and the process for submitting pull requests.
+Contributions are welcome! Please read our [Contributing Guide](https://github.com/itsSauraj/kit-cat/blob/master/CONTRIBUTING.md) (coming soon) for details on our code of conduct and the process for submitting pull requests.
 
 ### Areas Where We Need Help
 
@@ -321,7 +321,7 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the [LICENSE.rst](LICENSE.rst) file for details.
+This project is licensed under the MIT License - see the [LICENSE.rst](https://github.com/itsSauraj/kit-cat/blob/master/LICENSE.rst) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -332,9 +332,9 @@ This project is licensed under the MIT License - see the [LICENSE.rst](LICENSE.r
 
 ## 📞 Support & Contact
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/kitcat/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/kitcat/discussions)
-- **Documentation**: [docs/](docs/)
+- **Issues**: [GitHub Issues](https://github.com/itsSauraj/kit-cat/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/itsSauraj/kit-cat/discussions)
+- **Documentation**: [docs/](https://github.com/itsSauraj/kit-cat/tree/master/docs)
 
 ## 🔗 Related Projects
 

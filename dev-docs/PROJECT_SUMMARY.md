@@ -468,8 +468,8 @@ kitkat commit -m "Update file"
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/kitkat.git
-cd kitkat
+git clone https://github.com/itsSauraj/kit-cat.git
+cd kit-cat
 
 # Build debug version
 cargo build
