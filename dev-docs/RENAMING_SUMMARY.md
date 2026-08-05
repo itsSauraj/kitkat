@@ -75,11 +75,11 @@ To rename your GitHub repository and update URLs, follow these steps:
 # Check current remote URL
 git remote -v
 
-# Update remote URL (replace yourusername)
-git remote set-url origin https://github.com/yourusername/kitcat.git
+# Update remote URL
+git remote set-url origin https://github.com/itsSauraj/kit-cat.git
 
 # Or for SSH:
-git remote set-url origin git@github.com:yourusername/kitcat.git
+git remote set-url origin git@github.com:itsSauraj/kit-cat.git
 
 # Verify the change
 git remote -v
@@ -99,16 +99,16 @@ After renaming on GitHub, update these files to reflect the new repository URL:
 [package]
 name = "kitcat"
 # Add these:
-repository = "https://github.com/yourusername/kitcat"
-homepage = "https://github.com/yourusername/kitcat"
+repository = "https://github.com/itsSauraj/kit-cat"
+homepage = "https://github.com/itsSauraj/kit-cat"
 documentation = "https://docs.rs/kitcat"
 ```
 
 **Example changes in README.md:**
 ```markdown
 # Clone the repository
-git clone https://github.com/yourusername/kitcat.git
-cd kitcat
+git clone https://github.com/itsSauraj/kit-cat.git
+cd kit-cat
 ```
 
 ### Step 4: Update Badges (if using)
@@ -123,7 +123,7 @@ Update badge URLs in README.md:
 
 If you have collaborators, notify them to update their local repos:
 ```bash
-git remote set-url origin https://github.com/yourusername/kitcat.git
+git remote set-url origin https://github.com/itsSauraj/kit-cat.git
 ```
 
 ## Publishing to Crates.io

@@ -83,7 +83,7 @@ cargo install kitcat --version 0.2.0-beta.1
 
 ### Via DEB (Ubuntu/Debian)
 \`\`\`bash
-wget https://github.com/itsSauraj/kit-kat/releases/download/v0.2.0-beta.1/kitcat_0.2.0-beta.1_amd64.deb
+wget https://github.com/itsSauraj/kit-cat/releases/download/v0.2.0-beta.1/kitcat_0.2.0-beta.1_amd64.deb
 sudo dpkg -i kitcat_0.2.0-beta.1_amd64.deb
 \`\`\`
 
@@ -116,7 +116,7 @@ git push origin --tags
 
 ### Step 4: Watch the Magic! ✨
 
-Visit: https://github.com/itsSauraj/kit-kat/actions
+Visit: https://github.com/itsSauraj/kit-cat/actions
 
 The workflow will:
 1. ⏳ Create GitHub release (1 minute)
@@ -246,7 +246,7 @@ cargo install kitcat
 **Check**:
 1. Is CARGO_TOKEN set in GitHub secrets?
 2. Does Cargo.toml have correct metadata?
-3. Check Actions logs: https://github.com/itsSauraj/kit-kat/actions
+3. Check Actions logs: https://github.com/itsSauraj/kit-cat/actions
 
 ### MSI creation fails
 
@@ -279,7 +279,7 @@ git push origin v0.2.0-beta.1
 
 ### During Release
 
-Watch progress: https://github.com/itsSauraj/kit-kat/actions
+Watch progress: https://github.com/itsSauraj/kit-cat/actions
 
 Each job shows:
 - ✅ Green: Success
@@ -289,7 +289,7 @@ Each job shows:
 
 ### After Release
 
-Check release page: https://github.com/itsSauraj/kit-kat/releases
+Check release page: https://github.com/itsSauraj/kit-cat/releases
 
 Should show:
 - Release notes (from tag message)
@@ -370,9 +370,9 @@ After successful release:
 
 ## 💬 Questions?
 
-- **Issues**: https://github.com/itsSauraj/kit-kat/issues
-- **Actions logs**: https://github.com/itsSauraj/kit-kat/actions
-- **Releases**: https://github.com/itsSauraj/kit-kat/releases
+- **Issues**: https://github.com/itsSauraj/kit-cat/issues
+- **Actions logs**: https://github.com/itsSauraj/kit-cat/actions
+- **Releases**: https://github.com/itsSauraj/kit-cat/releases
 
 ---
 

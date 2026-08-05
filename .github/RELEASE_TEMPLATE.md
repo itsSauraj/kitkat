@@ -34,7 +34,7 @@ cargo install kitcat
 
 ### Via DEB Package (Debian/Ubuntu)
 \`\`\`bash
-wget https://github.com/itsSauraj/kit-kat/releases/download/vX.Y.Z/kitcat_X.Y.Z_amd64.deb
+wget https://github.com/itsSauraj/kit-cat/releases/download/vX.Y.Z/kitcat_X.Y.Z_amd64.deb
 sudo dpkg -i kitcat_X.Y.Z_amd64.deb
 \`\`\`
 
@@ -44,15 +44,15 @@ Download `kitcat-X.Y.Z-windows-x86_64.msi` and run the installer.
 ### Via Tarball (Linux/macOS)
 \`\`\`bash
 # Linux
-wget https://github.com/itsSauraj/kit-kat/releases/download/vX.Y.Z/kitcat-X.Y.Z-linux-x86_64.tar.gz
+wget https://github.com/itsSauraj/kit-cat/releases/download/vX.Y.Z/kitcat-X.Y.Z-linux-x86_64.tar.gz
 tar xzf kitcat-X.Y.Z-linux-x86_64.tar.gz
 sudo mv kitcat-X.Y.Z-linux-x86_64/* /usr/local/bin/
 
 # macOS (Intel)
-wget https://github.com/itsSauraj/kit-kat/releases/download/vX.Y.Z/kitcat-X.Y.Z-macos-x86_64.tar.gz
+wget https://github.com/itsSauraj/kit-cat/releases/download/vX.Y.Z/kitcat-X.Y.Z-macos-x86_64.tar.gz
 
 # macOS (Apple Silicon)
-wget https://github.com/itsSauraj/kit-kat/releases/download/vX.Y.Z/kitcat-X.Y.Z-macos-aarch64.tar.gz
+wget https://github.com/itsSauraj/kit-cat/releases/download/vX.Y.Z/kitcat-X.Y.Z-macos-aarch64.tar.gz
 \`\`\`
 
 ## 📦 Binary Aliases
@@ -72,7 +72,7 @@ All packages include 4 command aliases:
 \`\`\`
 
 ## 📝 Changelog
-See [CHANGELOG.md](https://github.com/itsSauraj/kit-kat/blob/master/CHANGELOG.md) for complete history.
+See [CHANGELOG.md](https://github.com/itsSauraj/kit-cat/blob/master/CHANGELOG.md) for complete history.
 
 ## 🙏 Contributors
 - @username1 - Contributed feature X
@@ -87,13 +87,13 @@ Special thanks to all contributors and testers!
 - Z issues closed
 
 ## 🔗 Links
-- **Documentation**: https://github.com/itsSauraj/kit-kat#readme
-- **Report Issues**: https://github.com/itsSauraj/kit-kat/issues
-- **Discussions**: https://github.com/itsSauraj/kit-kat/discussions
+- **Documentation**: https://github.com/itsSauraj/kit-cat#readme
+- **Report Issues**: https://github.com/itsSauraj/kit-cat/issues
+- **Discussions**: https://github.com/itsSauraj/kit-cat/discussions
 
 ---
 
-**Full Changelog**: https://github.com/itsSauraj/kit-kat/compare/vX.Y.Z-1...vX.Y.Z
+**Full Changelog**: https://github.com/itsSauraj/kit-cat/compare/vX.Y.Z-1...vX.Y.Z
 
 Built with 🦀 Rust
 EOF
